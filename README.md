@@ -1,6 +1,6 @@
 ## Hey people 👋
 
-I'm Alna, a Computer Science Undergrad, currently in my last year of college.<br>Excited about learning Cybersecurity and UI/UX Development.
+I'm Alna, a Computer Science Undergrad, currently in my last year of college.<br>Excited about learning AI, Cybersecurity and UI/UX Development.
 
 
 # Techs I have used and know:
